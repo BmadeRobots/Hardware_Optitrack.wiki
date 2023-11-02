@@ -33,10 +33,8 @@ https://wiki.ros.org/rosbridge_suite
     export ROS_MASTER_URI=http://192.168.100.170:11311
 <br>
 
-### Start rosbridge server
     roslaunch rosbridge_server rosbridge_websocket.launch
 <br>
 
-### Start Launch File
     roslaunch optitrack_fake_localization Optitrack_odom.launch
 <br>
