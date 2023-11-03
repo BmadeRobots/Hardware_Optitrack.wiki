@@ -1,23 +1,24 @@
-## Install ROS Melodic
+### Install ROS Melodic
 https://wiki.ros.org/melodic/Installation/Ubuntu <br>
 
-## Create Catkin Workspace
+### Create Catkin Workspace
 https://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
-## Download to catkin ws src folder
+### Download to catkin ws src folder
 https://github.com/ros-drivers/vrpn_client_ros/tree/kinetic-devel <br>
-https://github.com/ros-planning/navigation_msgs.git <br>
-https://github.com/BmadeRobots/optitrack_fake_localization.git <br>
 
-## Rename Folder
-navigation_msgs <br>
-optitrack_fake_localization <br>
+### Rename Folder
 vrpn_client_ros <br>
 
-## Install ROS bridge
+### Edit the IP address in launch file
+go to sample.launch file and edit the ip address of the PC running Motive software <br>
+\<arg name="server" default="localhost"/> <br>
+\<arg name="server" default="ip_address"/>
+
+### Install ROS bridge
 https://wiki.ros.org/rosbridge_suite
 
-## Terminal
+### Terminal
     cd ~/catkin_ws/ 
 <br>
 
