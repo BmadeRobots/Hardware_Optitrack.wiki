@@ -1,1 +1,1 @@
-1. Installation Instructions ROS
+[1. Install Optitrack ROS](https://github.com/BmadeRobots/Hardware_Optitrack/wiki/Install-Optitrack_ROS)
